@@ -111,12 +111,12 @@ void dualssd::epdSetup() {
             epdWrite(CMD_WINDOW_X_SIZE + CONTROLLER_ONE, 2, 0x31, 0x00);
             epdWrite(CMD_WINDOW_Y_SIZE + CONTROLLER_ONE, 4, 0x00, 0x00, 0x0F, 0x01);
             epdWrite(CMD_XSTART_POS + CONTROLLER_ONE, 1, 0x31);
-            epdWrite(CMD_YSTART_POS + CONTROLLER_ONE, 2, 0x01, 0x00);
+            epdWrite(CMD_YSTART_POS + CONTROLLER_ONE, 2, 0x00, 0x00);
 
             epdWrite(CMD_WINDOW_X_SIZE + CONTROLLER_TWO, 2, 0x00, 0x31);
             epdWrite(CMD_WINDOW_Y_SIZE + CONTROLLER_TWO, 4, 0x00, 0x00, 0x0F, 0x01);
             epdWrite(CMD_XSTART_POS + CONTROLLER_TWO, 1, 0x00);
-            epdWrite(CMD_YSTART_POS + CONTROLLER_TWO, 2, 0x0F, 0x01);
+            epdWrite(CMD_YSTART_POS + CONTROLLER_TWO, 2, 0x00, 0x00);
 
             epdWrite(CMD_BORDER_WAVEFORM_CTRL, 1, 0x01);
             break;
